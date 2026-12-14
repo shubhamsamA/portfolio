@@ -139,13 +139,13 @@ export const Card = ({ card, index, layout = false }) => {
       <AnimatePresence>
         {open && (
           <div className="fixed inset-0 h-screen z-50 overflow-auto">
-            <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} className="bg-black/80 backdrop-blur-lg h-full w-full fixed inset-0" />
-            <motion.div ref={containerRef} className="max-w-5xl mx-auto bg-white dark:bg-neutral-900 h-fit z-[60] my-10 p-4 md:p-10 rounded-3xl font-sans relative">
+            <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} className="bg-black/50 backdrop-blur-lg h-full w-full fixed inset-0" />
+            <motion.div ref={containerRef} className="max-w-5xl mx-auto bg-white  h-fit z-[60] my-10 p-4 md:p-10 rounded-3xl font-sans relative">
               <button className="sticky top-4 h-8 w-8 right-0 ml-auto bg-black dark:bg-white rounded-full flex items-center justify-center" onClick={handleClose}>
-                <IconX className="h-6 w-6 text-neutral-100 dark:text-neutral-900" />
+                <IconX className="h-6 w-6 text-black " />
               </button>
               
-              <TextGenerateEffect className=" text-4xl font-semibold text-neutral-700 mt-4 dark:text-white" words={card.title}/>
+              <TextGenerateEffect className=" text-4xl font-semibold text-black mt-4 " words={card.title}/>
            
               <motion.div className="py-10"
                  initial={{ opacity: 0, y: -50 }}
@@ -204,7 +204,7 @@ export const Card = ({ card, index, layout = false }) => {
         {(card.technologies ?? "").split(",").map((tech, index) => (
           <span 
             key={index} 
-            className="text-sm md:text-base font-medium text-black dark:text-white bg-gray-100 dark:bg-gray-800 px-2 py-1 rounded-full"
+            className="text-sm md:text-base font-medium text-black  bg-gray-100  px-2 py-1 rounded-full"
           >
             {tech.trim()}
           </span>

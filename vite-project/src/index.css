@@ -14,5 +14,378 @@ body,
 }
 
 body {
-  background-color: #4d4646;
+  background-color: #ffffff;
+  color: #000000;
+  font-family: 'Plus Jakarta Sans', Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Plus Jakarta Sans', Inter, system-ui, sans-serif;
+}
+
+/* Code block styles for blog posts */
+.prose pre {
+  background-color: #1e1e1e;
+  border-radius: 8px;
+  padding: 16px;
+  margin: 24px 0;
+  overflow-x: auto;
+  border: 1px solid #333333;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.prose pre code {
+  background-color: transparent;
+  padding: 0;
+  margin: 0;
+  font-family: 'JetBrains Mono', 'Fira Code', 'Monaco', 'Consolas', monospace;
+  font-size: 14px;
+  line-height: 1.6;
+  color: #d4d4d4;
+  display: block;
+  white-space: pre;
+  word-break: normal;
+  word-wrap: normal;
+}
+
+.prose code:not(pre code) {
+  background-color: #f0f0f0;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-family: 'JetBrains Mono', 'Fira Code', 'Monaco', 'Consolas', monospace;
+  font-size: 0.9em;
+  color: #1a1a1a;
+  border: 1px solid #e0e0e0;
+}
+
+/* Syntax highlighting for code blocks (VS Code Dark theme inspired) */
+.prose .language-jsx .token.comment,
+.prose .language-javascript .token.comment,
+.prose .language-typescript .token.comment,
+.prose .language-text .token.comment {
+  color: #6a9955;
+  font-style: italic;
+}
+
+.prose .language-jsx .token.keyword,
+.prose .language-javascript .token.keyword,
+.prose .language-typescript .token.keyword {
+  color: #c586c0;
+}
+
+.prose .language-jsx .token.function,
+.prose .language-javascript .token.function,
+.prose .language-typescript .token.function {
+  color: #dcdcaa;
+}
+
+.prose .language-jsx .token.string,
+.prose .language-javascript .token.string,
+.prose .language-typescript .token.string {
+  color: #ce9178;
+}
+
+.prose .language-jsx .token.number,
+.prose .language-javascript .token.number,
+.prose .language-typescript .token.number {
+  color: #b5cea8;
+}
+
+.prose .language-jsx .token.operator,
+.prose .language-javascript .token.operator,
+.prose .language-typescript .token.operator {
+  color: #d4d4d4;
+}
+
+.prose .language-jsx .token.punctuation,
+.prose .language-javascript .token.punctuation,
+.prose .language-typescript .token.punctuation {
+  color: #d4d4d4;
+}
+
+.prose .language-jsx .token.tag,
+.prose .language-javascript .token.tag,
+.prose .language-typescript .token.tag {
+  color: #569cd6;
+}
+
+.prose .language-jsx .token.attr-name,
+.prose .language-javascript .token.attr-name,
+.prose .language-typescript .token.attr-name {
+  color: #9cdcfe;
+}
+
+.prose .language-jsx .token.attr-value,
+.prose .language-javascript .token.attr-value,
+.prose .language-typescript .token.attr-value {
+  color: #ce9178;
+}
+
+.prose .language-jsx .token.class-name,
+.prose .language-javascript .token.class-name,
+.prose .language-typescript .token.class-name {
+  color: #4ec9b0;
+}
+
+.prose .language-jsx .token.boolean,
+.prose .language-javascript .token.boolean,
+.prose .language-typescript .token.boolean {
+  color: #569cd6;
+}
+
+.prose .language-jsx .token.constant,
+.prose .language-javascript .token.constant,
+.prose .language-typescript .token.constant {
+  color: #569cd6;
+}
+
+.prose .language-jsx .token.property,
+.prose .language-javascript .token.property,
+.prose .language-typescript .token.property {
+  color: #9cdcfe;
+}
+
+.prose .language-jsx .token.import,
+.prose .language-javascript .token.import,
+.prose .language-typescript .token.import {
+  color: #c586c0;
+}
+
+.prose .language-jsx .token.export,
+.prose .language-javascript .token.export,
+.prose .language-typescript .token.export {
+  color: #c586c0;
+}
+
+.prose .language-jsx .token.from,
+.prose .language-javascript .token.from,
+.prose .language-typescript .token.from {
+  color: #c586c0;
+}
+
+.prose .language-jsx .token.as,
+.prose .language-javascript .token.as,
+.prose .language-typescript .token.as {
+  color: #c586c0;
+}
+
+.prose .language-jsx .token.const,
+.prose .language-javascript .token.const,
+.prose .language-typescript .token.const {
+  color: #c586c0;
+}
+
+.prose .language-jsx .token.let,
+.prose .language-javascript .token.let,
+.prose .language-typescript .token.let {
+  color: #c586c0;
+}
+
+.prose .language-jsx .token.var,
+.prose .language-javascript .token.var,
+.prose .language-typescript .token.var {
+  color: #c586c0;
+}
+
+.prose .language-jsx .token.return,
+.prose .language-javascript .token.return,
+.prose .language-typescript .token.return {
+  color: #c586c0;
+}
+
+.prose .language-jsx .token.if,
+.prose .language-javascript .token.if,
+.prose .language-typescript .token.if {
+  color: #c586c0;
+}
+
+.prose .language-jsx .token.else,
+.prose .language-javascript .token.else,
+.prose .language-typescript .token.else {
+  color: #c586c0;
+}
+
+.prose .language-jsx .token.for,
+.prose .language-javascript .token.for,
+.prose .language-typescript .token.for {
+  color: #c586c0;
+}
+
+.prose .language-jsx .token.while,
+.prose .language-javascript .token.while,
+.prose .language-typescript .token.while {
+  color: #c586c0;
+}
+
+.prose .language-jsx .token.await,
+.prose .language-javascript .token.await,
+.prose .language-typescript .token.await {
+  color: #c586c0;
+}
+
+.prose .language-jsx .token.async,
+.prose .language-javascript .token.async,
+.prose .language-typescript .token.async {
+  color: #c586c0;
+}
+
+.prose .language-jsx .token.arrow,
+.prose .language-javascript .token.arrow,
+.prose .language-typescript .token.arrow {
+  color: #d4d4d4;
+}
+
+/* Base prose content spacing */
+.prose {
+  line-height: 1.8;
+}
+
+.prose p {
+  margin: 16px 0;
+  color: #333333;
+}
+
+.prose h2 {
+  margin: 40px 0 20px 0;
+  color: #1a1a1a;
+  font-weight: 700;
+  padding-bottom: 8px;
+  border-bottom: 2px solid #e5e5e5;
+}
+
+.prose h3 {
+  margin: 32px 0 16px 0;
+  color: #1a1a1a;
+  font-weight: 600;
+}
+
+.prose ul {
+  margin: 16px 0;
+  padding-left: 24px;
+}
+
+.prose li {
+  margin: 8px 0;
+  color: #333333;
+  line-height: 1.7;
+}
+
+.prose li p {
+  margin: 4px 0;
+}
+
+/* Note/Callout styling */
+.prose .blog-note,
+.prose .note,
+.prose .callout {
+  background-color: #fffbeb;
+  border: 1px solid #fcd34d;
+  border-left: 4px solid #f59e0b;
+  border-radius: 8px;
+  padding: 16px 20px;
+  margin: 24px 0;
+  color: #78350f;
+  display: block;
+}
+
+.prose .blog-note strong,
+.prose .note strong,
+.prose .callout strong {
+  color: #92400e;
+  font-weight: 700;
+}
+
+.prose .blog-note::before {
+  content: "💡 ";
+  font-size: 1.1em;
+}
+
+/* Table styles */
+.prose table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 24px 0;
+  font-size: 14px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.prose th,
+.prose td {
+  border: 1px solid #e0e0e0;
+  padding: 12px 16px;
+  text-align: left;
+}
+
+.prose th {
+  background-color: #f5f5f5;
+  font-weight: 600;
+  color: #1a1a1a;
+  border-bottom: 2px solid #d0d0d0;
+}
+
+.prose td {
+  background-color: #ffffff;
+  color: #333333;
+}
+
+.prose tbody tr:nth-child(even) td {
+  background-color: #fafafa;
+}
+
+.prose tbody tr:hover td {
+  background-color: #f0f4f8;
+}
+
+/* Console/log output style for language-text */
+.prose pre code.language-text {
+  background-color: #1e1e1e;
+  color: #b0b0b0;
+  font-family: 'JetBrains Mono', 'Fira Code', 'Monaco', 'Consolas', monospace;
+}
+
+.prose pre:has(code.language-text) {
+  background-color: #0d1117;
+  border: 1px solid #30363d;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.prose .font-mono {
+  font-family: 'JetBrains Mono', 'Fira Code', 'Monaco', 'Consolas', monospace;
+}
+
+/* Strong/bold text in prose */
+.prose strong {
+  color: #1a1a1a;
+  font-weight: 600;
+}
+
+/* Links in prose */
+.prose a {
+  color: #2563eb;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.prose a:hover {
+  color: #1d4ed8;
+}
+
+/* Blockquote styling */
+.prose blockquote {
+  border-left: 4px solid #3b82f6;
+  background-color: #eff6ff;
+  padding: 16px 20px;
+  margin: 24px 0;
+  border-radius: 0 8px 8px 0;
+  color: #1e40af;
+  font-style: italic;
+}
+
+/* HR styling */
+.prose hr {
+  border: none;
+  border-top: 2px solid #e5e5e5;
+  margin: 40px 0;
 }
